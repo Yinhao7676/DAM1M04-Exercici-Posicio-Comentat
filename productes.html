@@ -1,85 +1,162 @@
 <!DOCTYPE html>
+<!-- Línea original 1: Indica al navegador que el documento utiliza HTML5; no es una etiqueta visible. -->
+<!-- Línea original 2: Empieza el documento HTML que contiene toda la página; lang="ca" declara el idioma catalán. -->
 <html lang="ca">
+<!-- Línea original 3: Abre la cabecera técnica: configuración, título y estilos; no es el contenido visible. -->
 <head>
+    <!-- Línea original 4: Usa UTF-8 para mostrar correctamente acentos, ñ y otros símbolos. -->
     <meta charset="UTF-8">
+    <!-- Línea original 5: Adapta la anchura inicial a la pantalla del dispositivo; no sustituye al CSS responsive. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Línea original 6: Define el nombre de la pestaña del navegador. -->
     <title>Productes - Roba FIL</title>
+    <!-- Línea original 7: Conecta esta página con el archivo CSS externo global.css; allí se definen sus estilos. -->
     <link rel="stylesheet" href="global.css">
+    <!-- Línea original 8: Abre CSS interno: estos estilos solo afectan a esta página HTML. -->
     <style>
+        /* Línea original 9: Selecciona los elementos con la clase filtres; abre su bloque de estilos. */
         .filtres {
+            /* Línea original 10: Pone el color de fondo: #dcebdd. */
             background-color: #dcebdd;
+            /* Línea original 11: Deja espacio INTERIOR entre el contenido y el borde: 15px para los cuatro lados. */
             padding: 15px;
+            /* Línea original 12: Deja este espacio EXTERIOR por debajo: 20px. */
             margin-bottom: 20px;
+        /* Línea original 13: Cierra el bloque CSS actual; las reglas de arriba ya no continúan después de esta llave. */
         }
 
+        /* Línea original 15: Selecciona los elementos con la clase filtres; el espacio indica elementos descendientes, incluso dentro de otras cajas; abre su bloque de estilos. */
         .filtres a {
+            /* Línea original 16: Permite una caja con padding y tamaño que sigue en la misma línea si cabe. */
             display: inline-block;
+            /* Línea original 17: Deja espacio EXTERIOR: 5px 15px 5px 0 para arriba, derecha, abajo e izquierda, en ese orden. */
             margin: 5px 15px 5px 0;
+            /* Línea original 18: Pone el color del texto: #245c3b. */
             color: #245c3b;
+        /* Línea original 19: Cierra el bloque CSS actual; las reglas de arriba ya no continúan después de esta llave. */
         }
 
+        /* Línea original 21: Comentario del autor sobre el bloque que viene a continuación; el navegador no lo ejecuta. */
         /* Targetes amb Flex que salten de línia */
+        /* Línea original 22: Selecciona los elementos con la clase productes; abre su bloque de estilos. */
         .productes {
+            /* Línea original 23: Activa Flexbox: coloca los hijos directos en fila por defecto y permite distribuir su espacio. */
             display: flex;
+            /* Línea original 24: Permite que las cajas flex pasen a otra fila cuando no caben; no obliga a que todas estén en una sola fila. */
             flex-wrap: wrap;
+            /* Línea original 25: Deja esta separación entre los elementos de Flex o Grid: 20px. */
             gap: 20px;
+        /* Línea original 26: Cierra el bloque CSS actual; las reglas de arriba ya no continúan después de esta llave. */
         }
 
+        /* Línea original 28: Selecciona los elementos con la clase producte; abre su bloque de estilos. */
         .producte {
+            /* Línea original 29: Resume grow, shrink y basis: puede crecer (1), puede encogerse (1) y parte de un ancho de 260px; junto a flex-wrap permite tarjetas adaptables. */
             flex: 1 1 260px;
+            /* Línea original 30: Pone el color de fondo: white. */
             background-color: white;
+            /* Línea original 31: Deja espacio INTERIOR entre el contenido y el borde: 20px para los cuatro lados. */
             padding: 20px;
+            /* Línea original 32: Dibuja un borde: 1px solid #ccc; 1px es el grosor, solid es línea continua y el último valor es el color. */
             border: 1px solid #ccc;
+            /* Línea original 33: Deja este margen al desplazarse a un ancla para que el menú fijo no tape el destino: 90px. */
             scroll-margin-top: 90px;
+        /* Línea original 34: Cierra el bloque CSS actual; las reglas de arriba ya no continúan después de esta llave. */
         }
 
+        /* Línea original 36: Selecciona los elementos con la clase imatge; abre su bloque de estilos. */
         .imatge {
+            /* Línea original 37: Fija el ancho en 100%; el porcentaje se calcula respecto a su contenedor. */
             width: 100%;
+            /* Línea original 38: Pone el color de fondo: #ddd. */
             background-color: #ddd;
+            /* Línea original 39: Fija la altura de la caja: 220px. */
             height: 220px;
+            /* Línea original 40: Escala la imagen para que se vea entera dentro de su caja sin deformarse; puede dejar espacio sin cubrir. */
             object-fit: contain;
+        /* Línea original 41: Cierra el bloque CSS actual; las reglas de arriba ya no continúan después de esta llave. */
         }
+    <!-- Línea original 42: Cierra el bloque de CSS interno. -->
     </style>
+<!-- Línea original 43: Cierra la cabecera técnica. -->
 </head>
+<!-- Línea original 44: Abre el contenido que se ve en la página. -->
 <body>
+    <!-- Línea original 45: Agrupa los enlaces del menú de navegación. -->
     <nav>
+        <!-- Línea original 46: Enlace relativo: abre index.html desde la carpeta de esta página; ATENCIÓN: el archivo original se llama Index.html y en servidores Linux importa la mayúscula. -->
         <a href="index.html">Inici</a>
+        <!-- Línea original 47: Enlace relativo: abre productes.html desde la carpeta de esta página. -->
         <a href="productes.html">Productes</a>
+        <!-- Línea original 48: Enlace relativo: abre contacte.html desde la carpeta de esta página. -->
         <a href="contacte.html">Contacte</a>
+    <!-- Línea original 49: Cierra el menú. -->
     </nav>
 
+    <!-- Línea original 51: Abre el contenido principal de la página. -->
     <main>
+        <!-- Línea original 52: Muestra el título principal, de nivel 1. -->
         <h1>Els nostres productes</h1>
+        <!-- Línea original 53: Muestra un párrafo de texto. -->
         <p>Roba i complements de la nostra botiga.</p>
 
+        <!-- Línea original 55: Abre una caja genérica para agrupar contenido; class="filtres" permite aplicar estilos con selectores que empiezan por punto. -->
         <div class="filtres">
+            <!-- Línea original 56: Marca un texto importante, normalmente en negrita. -->
             <strong>Categories:</strong>
+            <!-- Línea original 57: Enlace interno: al pulsarlo baja al elemento cuyo id es samarreta; no filtra ni oculta productos. -->
             <a href="#samarreta">Samarretes</a>
+            <!-- Línea original 58: Enlace interno: al pulsarlo baja al elemento cuyo id es dessuadora; no filtra ni oculta productos. -->
             <a href="#dessuadora">Dessuadores</a>
+            <!-- Línea original 59: Enlace interno: al pulsarlo baja al elemento cuyo id es bossa; no filtra ni oculta productos. -->
             <a href="#bossa">Complements</a>
+        <!-- Línea original 60: Cierra la caja de agrupación. -->
         </div>
 
+        <!-- Línea original 62: Abre una sección temática de la página; class="productes" permite aplicar estilos con selectores que empiezan por punto. -->
         <section class="productes">
+            <!-- Línea original 63: Abre una tarjeta o bloque con contenido propio; class="producte" permite aplicar estilos con selectores que empiezan por punto; id="samarreta" identifica este elemento y se selecciona en CSS con #samarreta. -->
             <article class="producte" id="samarreta">
+                <!-- Línea original 64: Inserta la imagen de src="https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&amp;fit=crop&amp;w=600&amp;q=80"; se descarga de Internet; alt="Samarreta blanca penjada en un penjador" describe la imagen si no se ve o se usa un lector de pantalla; class="imatge" permite aplicar estilos con selectores que empiezan por punto. -->
                 <img class="imatge" src="https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Samarreta blanca penjada en un penjador">
+                <!-- Línea original 65: Muestra un título de sección, de nivel 2. -->
                 <h2>Samarreta blanca</h2>
+                <!-- Línea original 66: Muestra un párrafo de texto. -->
                 <p>Preu: 15 €</p>
+            <!-- Línea original 67: Cierra la tarjeta. -->
             </article>
+            <!-- Línea original 68: Abre una tarjeta o bloque con contenido propio; class="producte" permite aplicar estilos con selectores que empiezan por punto; id="dessuadora" identifica este elemento y se selecciona en CSS con #dessuadora. -->
             <article class="producte" id="dessuadora">
+                <!-- Línea original 69: Inserta la imagen de src="https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/444967/item/goods_58_444967.jpg"; se descarga de Internet; alt="Dessuadora verda amb caputxa" describe la imagen si no se ve o se usa un lector de pantalla; class="imatge" permite aplicar estilos con selectores que empiezan por punto. -->
                 <img class="imatge" src="https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/444967/item/goods_58_444967.jpg" alt="Dessuadora verda amb caputxa">
+                <!-- Línea original 70: Muestra un título de sección, de nivel 2. -->
                 <h2>Dessuadora verda</h2>
+                <!-- Línea original 71: Muestra un párrafo de texto. -->
                 <p>Preu: 30 €</p>
+            <!-- Línea original 72: Cierra la tarjeta. -->
             </article>
+            <!-- Línea original 73: Abre una tarjeta o bloque con contenido propio; class="producte" permite aplicar estilos con selectores que empiezan por punto; id="bossa" identifica este elemento y se selecciona en CSS con #bossa. -->
             <article class="producte" id="bossa">
+                <!-- Línea original 74: Inserta la imagen de src="https://www.forestbound.com/cdn/shop/files/CANVASTOTE-NOTEXT_161_1024x.jpg?v=1750190955"; se descarga de Internet; alt="Bossa de tela de color natural amb nanses marrons" describe la imagen si no se ve o se usa un lector de pantalla; class="imatge" permite aplicar estilos con selectores que empiezan por punto. -->
                 <img class="imatge" src="https://www.forestbound.com/cdn/shop/files/CANVASTOTE-NOTEXT_161_1024x.jpg?v=1750190955" alt="Bossa de tela de color natural amb nanses marrons">
+                <!-- Línea original 75: Muestra un título de sección, de nivel 2. -->
                 <h2>Bossa de tela</h2>
+                <!-- Línea original 76: Muestra un párrafo de texto. -->
                 <p>Preu: 10 €</p>
+            <!-- Línea original 77: Cierra la tarjeta. -->
             </article>
+        <!-- Línea original 78: Cierra la sección. -->
         </section>
+    <!-- Línea original 79: Cierra el contenido principal. -->
     </main>
 
+    <!-- Línea original 81: Abre el pie de página. -->
     <footer>
+        <!-- Línea original 82: Muestra un párrafo de texto. -->
         <p>Roba FIL · ychen@iesesteveterradas.cat · 2026</p>
+    <!-- Línea original 83: Cierra el pie de página. -->
     </footer>
+<!-- Línea original 84: Cierra el contenido visible. -->
 </body>
+<!-- Línea original 85: Cierra el documento HTML. -->
 </html>

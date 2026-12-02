@@ -1,101 +1,190 @@
 <!DOCTYPE html>
+<!-- Línea original 1: Indica al navegador que el documento utiliza HTML5; no es una etiqueta visible. -->
+<!-- Línea original 2: Empieza el documento HTML que contiene toda la página; lang="ca" declara el idioma catalán. -->
 <html lang="ca">
+<!-- Línea original 3: Abre la cabecera técnica: configuración, título y estilos; no es el contenido visible. -->
 <head>
+    <!-- Línea original 4: Usa UTF-8 para mostrar correctamente acentos, ñ y otros símbolos. -->
     <meta charset="UTF-8">
+    <!-- Línea original 5: Adapta la anchura inicial a la pantalla del dispositivo; no sustituye al CSS responsive. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Línea original 6: Define el nombre de la pestaña del navegador. -->
     <title>Contacte - Roba FIL</title>
+    <!-- Línea original 7: Conecta esta página con el archivo CSS externo global.css; allí se definen sus estilos. -->
     <link rel="stylesheet" href="global.css">
+    <!-- Línea original 8: Abre CSS interno: estos estilos solo afectan a esta página HTML. -->
     <style>
+        /* Línea original 9: Comentario del autor sobre el bloque que viene a continuación; el navegador no lo ejecuta. */
         /* Formulari i informació en dues columnes */
+        /* Línea original 10: Selecciona los elementos con la clase contacte; abre su bloque de estilos. */
         .contacte {
+            /* Línea original 11: Activa Grid: organiza los hijos en filas y columnas. */
             display: grid;
+            /* Línea original 12: Crea dos columnas de igual tamaño: cada 1fr recibe la mitad del espacio disponible después del gap. */
             grid-template-columns: 1fr 1fr;
+            /* Línea original 13: Deja esta separación entre los elementos de Flex o Grid: 30px. */
             gap: 30px;
+        /* Línea original 14: Cierra el bloque CSS actual; las reglas de arriba ya no continúan después de esta llave. */
         }
 
+        /* Línea original 16: Aplica las mismas reglas a cada selector separado por comas: .formulari, .informacio; abre su bloque de estilos. */
         .formulari, .informacio {
+            /* Línea original 17: Pone el color de fondo: white. */
             background-color: white;
+            /* Línea original 18: Dibuja un borde: 1px solid #ccc; 1px es el grosor, solid es línea continua y el último valor es el color. */
             border: 1px solid #ccc;
+            /* Línea original 19: Deja espacio INTERIOR entre el contenido y el borde: 20px para los cuatro lados. */
             padding: 20px;
+        /* Línea original 20: Cierra el bloque CSS actual; las reglas de arriba ya no continúan después de esta llave. */
         }
 
+        /* Línea original 22: Selecciona los nombres de los campos; abre su bloque de estilos. */
         label {
+            /* Línea original 23: Hace que el elemento empiece una línea propia y ocupe el ancho disponible por defecto. */
             display: block;
+            /* Línea original 24: Deja este espacio EXTERIOR por encima: 15px. */
             margin-top: 15px;
+            /* Línea original 25: Deja este espacio EXTERIOR por debajo: 5px. */
             margin-bottom: 5px;
+        /* Línea original 26: Cierra el bloque CSS actual; las reglas de arriba ya no continúan después de esta llave. */
         }
 
+        /* Línea original 28: Aplica las mismas reglas a cada selector separado por comas: input, textarea; abre su bloque de estilos. */
         input, textarea {
+            /* Línea original 29: Fija el ancho en 100%; el porcentaje se calcula respecto a su contenedor. */
             width: 100%;
+            /* Línea original 30: Deja espacio INTERIOR entre el contenido y el borde: 10px para los cuatro lados. */
             padding: 10px;
+            /* Línea original 31: Dibuja un borde: 1px solid #999; 1px es el grosor, solid es línea continua y el último valor es el color. */
             border: 1px solid #999;
+            /* Línea original 32: Elige la fuente; si no está disponible la primera, usa la siguiente (sans-serif es una familia genérica sin remates): Arial, sans-serif. */
             font-family: Arial, sans-serif;
+            /* Línea original 33: Fija el tamaño de las letras: 16px. */
             font-size: 16px;
+        /* Línea original 34: Cierra el bloque CSS actual; las reglas de arriba ya no continúan después de esta llave. */
         }
 
+        /* Línea original 36: Selecciona los campos de varias líneas; abre su bloque de estilos. */
         textarea {
+            /* Línea original 37: Permite al usuario cambiar la altura del textarea, pero no su anchura. */
             resize: vertical;
+        /* Línea original 38: Cierra el bloque CSS actual; las reglas de arriba ya no continúan después de esta llave. */
         }
 
+        /* Línea original 40: Selecciona los elementos con la clase mapa; abre su bloque de estilos. */
         .mapa {
+            /* Línea original 41: Pone el color de fondo: #ddd. */
             background-color: #ddd;
+            /* Línea original 42: Deja espacio INTERIOR entre el contenido y el borde: 50px 15px para arriba/abajo y después izquierda/derecha. */
             padding: 50px 15px;
+            /* Línea original 43: Centra horizontalmente el texto y otros contenidos en línea dentro de la caja. */
             text-align: center;
+            /* Línea original 44: Deja este espacio EXTERIOR por encima: 20px. */
             margin-top: 20px;
+        /* Línea original 45: Cierra el bloque CSS actual; las reglas de arriba ya no continúan después de esta llave. */
         }
 
+        /* Línea original 47: Comentario del autor sobre el bloque que viene a continuación; el navegador no lo ejecuta. */
         /* En pantalles petites posem una sola columna */
+        /* Línea original 48: Empieza una condición responsive: estas reglas solo se aplican si la pantalla mide como máximo 700 px de ancho. */
         @media (max-width: 700px) {
+            /* Línea original 49: Selecciona los elementos con la clase contacte; abre su bloque de estilos. */
             .contacte {
+                /* Línea original 50: Crea una sola columna que ocupa el espacio disponible; aquí sustituye a las dos columnas en pantallas pequeñas. */
                 grid-template-columns: 1fr;
+            /* Línea original 51: Cierra el bloque CSS actual; las reglas de arriba ya no continúan después de esta llave. */
             }
+        /* Línea original 52: Cierra el bloque CSS actual; las reglas de arriba ya no continúan después de esta llave. */
         }
+    <!-- Línea original 53: Cierra el bloque de CSS interno. -->
     </style>
+<!-- Línea original 54: Cierra la cabecera técnica. -->
 </head>
+<!-- Línea original 55: Abre el contenido que se ve en la página. -->
 <body>
+    <!-- Línea original 56: Agrupa los enlaces del menú de navegación. -->
     <nav>
+        <!-- Línea original 57: Enlace relativo: abre index.html desde la carpeta de esta página; ATENCIÓN: el archivo original se llama Index.html y en servidores Linux importa la mayúscula. -->
         <a href="index.html">Inici</a>
+        <!-- Línea original 58: Enlace relativo: abre productes.html desde la carpeta de esta página. -->
         <a href="productes.html">Productes</a>
+        <!-- Línea original 59: Enlace relativo: abre contacte.html desde la carpeta de esta página. -->
         <a href="contacte.html">Contacte</a>
+    <!-- Línea original 60: Cierra el menú. -->
     </nav>
 
+    <!-- Línea original 62: Abre el contenido principal de la página. -->
     <main>
+        <!-- Línea original 63: Muestra el título principal, de nivel 1. -->
         <h1>Contacte</h1>
+        <!-- Línea original 64: Muestra un párrafo de texto. -->
         <p>Pots contactar amb la nostra botiga.</p>
 
+        <!-- Línea original 66: Abre una caja genérica para agrupar contenido; class="contacte" permite aplicar estilos con selectores que empiezan por punto. -->
         <div class="contacte">
+            <!-- Línea original 67: Abre una sección temática de la página; class="formulari" permite aplicar estilos con selectores que empiezan por punto. -->
             <section class="formulari">
+                <!-- Línea original 68: Muestra un título de sección, de nivel 2. -->
                 <h2>Escriu-nos</h2>
+                <!-- Línea original 69: Muestra un párrafo de texto. -->
                 <p>Formulari de pràctica. No envia dades.</p>
+                <!-- Línea original 70: Abre un formulario que agrupa campos o botones ; aquí no hay servidor de recepción ni botón de envío: es una práctica de campos, no un sistema de mensajes. -->
                 <form>
+                    <!-- Línea original 71: Muestra el nombre o explicación de un campo del formulario; for="nom" lo une al campo que tiene ese mismo id. -->
                     <label for="nom">Nom</label>
+                    <!-- Línea original 72: Crea un campo de entrada; id="nom" identifica este elemento y se selecciona en CSS con #nom; type="text" permite escribir texto en una línea; name="nom" es el nombre del dato al enviar el formulario; required impide un envío normal del formulario si el campo está vacío; autocomplete="name" sugiere al navegador qué dato puede autocompletar. -->
                     <input type="text" id="nom" name="nom" autocomplete="name" required>
 
+                    <!-- Línea original 74: Muestra el nombre o explicación de un campo del formulario; for="email" lo une al campo que tiene ese mismo id. -->
                     <label for="email">Email</label>
+                    <!-- Línea original 75: Crea un campo de entrada; id="email" identifica este elemento y se selecciona en CSS con #email; type="email" pide una dirección con formato de correo; name="email" es el nombre del dato al enviar el formulario; required impide un envío normal del formulario si el campo está vacío; autocomplete="email" sugiere al navegador qué dato puede autocompletar. -->
                     <input type="email" id="email" name="email" autocomplete="email" required>
 
+                    <!-- Línea original 77: Muestra el nombre o explicación de un campo del formulario; for="missatge" lo une al campo que tiene ese mismo id. -->
                     <label for="missatge">Missatge</label>
+                    <!-- Línea original 78: Crea un campo de texto de varias líneas; id="missatge" identifica este elemento y se selecciona en CSS con #missatge; name="missatge" es el nombre del dato al enviar el formulario; required impide un envío normal del formulario si el campo está vacío; rows="5" fija la altura inicial aproximada en líneas. -->
                     <textarea id="missatge" name="missatge" rows="5" required></textarea>
+                <!-- Línea original 79: Cierra el formulario. -->
                 </form>
+            <!-- Línea original 80: Cierra la sección. -->
             </section>
 
+            <!-- Línea original 82: Abre una sección temática de la página; class="informacio" permite aplicar estilos con selectores que empiezan por punto. -->
             <section class="informacio">
+                <!-- Línea original 83: Muestra un título de sección, de nivel 2. -->
                 <h2>Informació de la botiga</h2>
+                <!-- Línea original 84: Muestra un párrafo de texto. -->
                 <p>Adreça: Carrer de la Roba, 10, Barcelona.</p>
+                <!-- Línea original 85: Muestra un párrafo de texto. -->
                 <p>Horari: de dilluns a divendres, de 10 a 20 h.</p>
+                <!-- Línea original 86: Muestra un párrafo de texto. -->
                 <p>Telèfon: 900 000 000.</p>
+                <!-- Línea original 87: Muestra un párrafo de texto. -->
                 <p>Vine a visitar-nos i descobreix la nostra roba.</p>
+                <!-- Línea original 88: Abre una caja genérica para agrupar contenido; class="mapa" permite aplicar estilos con selectores que empiezan por punto. -->
                 <div class="mapa">
+                    <!-- Línea original 89: Marca un texto importante, normalmente en negrita. -->
                     <strong>Roba FIL</strong>
+                    <!-- Línea original 90: Muestra un párrafo de texto. -->
                     <p>Carrer de la Roba, 10</p>
+                    <!-- Línea original 91: Muestra un párrafo de texto. -->
                     <p>Al costat de la plaça dels Fils, davant de la cafeteria El Botó.</p>
+                <!-- Línea original 92: Cierra la caja de agrupación. -->
                 </div>
+            <!-- Línea original 93: Cierra la sección. -->
             </section>
+        <!-- Línea original 94: Cierra la caja de agrupación. -->
         </div>
+    <!-- Línea original 95: Cierra el contenido principal. -->
     </main>
 
+    <!-- Línea original 97: Abre el pie de página. -->
     <footer>
+        <!-- Línea original 98: Muestra un párrafo de texto. -->
         <p>Roba FIL · ychen@iesesteveterradas.cat · 2026</p>
+    <!-- Línea original 99: Cierra el pie de página. -->
     </footer>
+<!-- Línea original 100: Cierra el contenido visible. -->
 </body>
+<!-- Línea original 101: Cierra el documento HTML. -->
 </html>

@@ -1,62 +1,115 @@
+/* Línea original 1: Comentario del autor sobre el bloque que viene a continuación; el navegador no lo ejecuta. */
 /* Estils comuns de les tres pàgines */
+/* Línea original 2: Selecciona todo el cuerpo de la página; abre su bloque de estilos. */
 body {
+    /* Línea original 3: Deja espacio EXTERIOR: 0 para los cuatro lados. */
     margin: 0;
+    /* Línea original 4: Elige la fuente; si no está disponible la primera, usa la siguiente (sans-serif es una familia genérica sin remates): Arial, sans-serif. */
     font-family: Arial, sans-serif;
+    /* Línea original 5: Pone el color de fondo: #f2f2f2. */
     background-color: #f2f2f2;
+    /* Línea original 6: Pone el color del texto: #222. */
     color: #222;
+/* Línea original 7: Cierra el bloque CSS actual; las reglas de arriba ya no continúan después de esta llave. */
 }
 
+/* Línea original 9: Selecciona todos los elementos de la página. */
 * {
+    /* Línea original 10: Incluye padding y bordes dentro del width/height indicado, para evitar que la caja se ensanche inesperadamente. */
     box-sizing: border-box;
+/* Línea original 11: Cierra el bloque CSS actual; las reglas de arriba ya no continúan después de esta llave. */
 }
 
+/* Línea original 13: Comentario del autor sobre el bloque que viene a continuación; el navegador no lo ejecuta. */
 /* Menú fix a la part superior */
+/* Línea original 14: Selecciona el menú de navegación; abre su bloque de estilos. */
 nav {
+    /* Línea original 15: Fija el menú respecto a la ventana: no se mueve al hacer scroll y sale del flujo normal; por eso main necesita margen superior. */
     position: fixed;
+    /* Línea original 16: Coloca el borde superior a 0 del borde superior de la ventana porque el menú usa position: fixed. */
     top: 0;
+    /* Línea original 17: Fija el ancho en 100%; el porcentaje se calcula respecto a su contenedor. */
     width: 100%;
+    /* Línea original 18: Pone el color de fondo: #245c3b. */
     background-color: #245c3b;
+    /* Línea original 19: Deja espacio INTERIOR entre el contenido y el borde: 20px para los cuatro lados. */
     padding: 20px;
+    /* Línea original 20: Centra horizontalmente el texto y otros contenidos en línea dentro de la caja. */
     text-align: center;
+/* Línea original 21: Cierra el bloque CSS actual; las reglas de arriba ya no continúan después de esta llave. */
 }
 
+/* Línea original 23: Selecciona los enlaces a que están dentro de nav; abre su bloque de estilos. */
 nav a {
+    /* Línea original 24: Pone el color del texto: white. */
     color: white;
+    /* Línea original 25: Deja espacio EXTERIOR: 0 12px para arriba/abajo y después izquierda/derecha. */
     margin: 0 12px;
+    /* Línea original 26: Quita la decoración del texto, por ejemplo el subrayado de un enlace. */
     text-decoration: none;
+/* Línea original 27: Cierra el bloque CSS actual; las reglas de arriba ya no continúan después de esta llave. */
 }
 
+/* Línea original 29: Selecciona nav a:hover; :hover activa el estilo cuando el ratón está encima; abre su bloque de estilos. */
 nav a:hover {
+    /* Línea original 30: Subraya el texto; en :hover aparece al pasar el ratón. */
     text-decoration: underline;
+/* Línea original 31: Cierra el bloque CSS actual; las reglas de arriba ya no continúan después de esta llave. */
 }
 
+/* Línea original 33: Comentario del autor sobre el bloque que viene a continuación; el navegador no lo ejecuta. */
 /* Contenidor centrat */
+/* Línea original 34: Selecciona el contenido principal; abre su bloque de estilos. */
 main {
+    /* Línea original 35: Limita el ancho a 1100px; puede ser menor si la pantalla no tiene suficiente espacio. */
     max-width: 1100px;
+    /* Línea original 36: Deja espacio EXTERIOR: 90px auto 30px para arriba, izquierda/derecha y abajo; auto en los laterales reparte el espacio y centra horizontalmente la caja. */
     margin: 90px auto 30px;
+    /* Línea original 37: Deja espacio INTERIOR entre el contenido y el borde: 20px para los cuatro lados. */
     padding: 20px;
+/* Línea original 38: Cierra el bloque CSS actual; las reglas de arriba ya no continúan después de esta llave. */
 }
 
+/* Línea original 40: Aplica las mismas reglas a cada selector separado por comas: h1, h2; abre su bloque de estilos. */
 h1, h2 {
+    /* Línea original 41: Pone el color del texto: #245c3b. */
     color: #245c3b;
+/* Línea original 42: Cierra el bloque CSS actual; las reglas de arriba ya no continúan después de esta llave. */
 }
 
+/* Línea original 44: Selecciona los botones; abre su bloque de estilos. */
 button {
+    /* Línea original 45: Pone el color de fondo: #245c3b. */
     background-color: #245c3b;
+    /* Línea original 46: Pone el color del texto: white. */
     color: white;
+    /* Línea original 47: Elimina el borde del elemento. */
     border: none;
+    /* Línea original 48: Deja espacio INTERIOR entre el contenido y el borde: 12px 20px para arriba/abajo y después izquierda/derecha. */
     padding: 12px 20px;
+    /* Línea original 49: Muestra la mano de enlace sobre el botón para indicar que se puede pulsar. */
     cursor: pointer;
+    /* Línea original 50: Fija el tamaño de las letras: 16px. */
     font-size: 16px;
+/* Línea original 51: Cierra el bloque CSS actual; las reglas de arriba ya no continúan después de esta llave. */
 }
 
+/* Línea original 53: Selecciona los botones; :hover activa el estilo cuando el ratón está encima; abre su bloque de estilos. */
 button:hover {
+    /* Línea original 54: Pone el color de fondo: #183e28. */
     background-color: #183e28;
+/* Línea original 55: Cierra el bloque CSS actual; las reglas de arriba ya no continúan después de esta llave. */
 }
 
+/* Línea original 57: Selecciona el pie de página; abre su bloque de estilos. */
 footer {
+    /* Línea original 58: Pone el color de fondo: #245c3b. */
     background-color: #245c3b;
+    /* Línea original 59: Pone el color del texto: white. */
     color: white;
+    /* Línea original 60: Centra horizontalmente el texto y otros contenidos en línea dentro de la caja. */
     text-align: center;
+    /* Línea original 61: Deja espacio INTERIOR entre el contenido y el borde: 20px para los cuatro lados. */
     padding: 20px;
+/* Línea original 62: Cierra el bloque CSS actual; las reglas de arriba ya no continúan después de esta llave. */
 }
